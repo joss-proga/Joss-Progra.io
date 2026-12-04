@@ -1,0 +1,250 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --verde: #176b4b;
+    --verde-oscuro: #104b36;
+    --texto: #20352b;
+    --borde: #cbd9cf;
+    --rojo: #b42318;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    color: var(--texto);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(9,62,42,.9),
+            rgba(31,112,75,.8)
+        ),
+        url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1800&q=80")
+        center/cover fixed;
+}
+
+.contenedor {
+    width: min(760px, 100%);
+    margin: auto;
+}
+
+.encabezado {
+    text-align: center;
+    color: white;
+    margin: 10px auto 26px;
+    text-shadow: 0 2px 8px #0006;
+}
+
+.etiqueta {
+    display: inline-block;
+    padding: 7px 13px;
+    border: 1px solid white;
+    border-radius: 30px;
+    font-size: .78rem;
+    letter-spacing: 1.2px;
+}
+
+.encabezado h1 {
+    font-size: clamp(2.1rem, 6vw, 3.3rem);
+    margin: 14px 0 8px;
+}
+
+.encabezado p {
+    line-height: 1.6;
+}
+
+.formulario-contenedor {
+    padding: clamp(20px, 5vw, 38px);
+    background: #fffffff7;
+    border-radius: 22px;
+    box-shadow: 0 18px 50px #0004;
+}
+
+h2 {
+    margin-top: 0;
+    color: var(--verde-oscuro);
+}
+
+.aviso {
+    padding: 12px 14px;
+    background: #fff8e8;
+    border-left: 4px solid #d39a27;
+    border-radius: 8px;
+    line-height: 1.5;
+}
+
+.campo {
+    margin: 20px 0;
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input:not([type="checkbox"]),
+select,
+textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1.5px solid var(--borde);
+    border-radius: 10px;
+    background: white;
+    color: var(--texto);
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--verde);
+    box-shadow: 0 0 0 3px #176b4b24;
+}
+
+small {
+    display: block;
+    color: #64746b;
+    margin-top: 6px;
+    line-height: 1.4;
+}
+
+.error {
+    display: block;
+    color: var(--rojo);
+    font-weight: bold;
+    font-size: .84rem;
+    margin-top: 6px;
+}
+
+.invalido {
+    border-color: var(--rojo) !important;
+    background: #fffafa !important;
+}
+
+.contador {
+    text-align: right;
+    color: #64746b;
+    font-size: .8rem;
+    margin-top: 5px;
+}
+
+.confirmacion {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    line-height: 1.45;
+}
+
+.confirmacion input {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    accent-color: var(--verde);
+    flex: none;
+}
+
+.botones {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+}
+
+button {
+    padding: 13px 20px;
+    border: 0;
+    border-radius: 10px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .2s;
+}
+
+button[type="submit"] {
+    background: linear-gradient(
+        120deg,
+        var(--verde),
+        var(--verde-oscuro)
+    );
+    color: white;
+    flex: 1;
+}
+
+.limpiar {
+    background: #e8f5ed;
+    color: var(--verde-oscuro);
+}
+
+button:hover {
+    filter: brightness(1.07);
+    transform: translateY(-2px);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #e2a72e;
+    outline-offset: 3px;
+}
+
+.estado {
+    display: none;
+    margin-top: 18px;
+    padding: 13px 15px;
+    border-radius: 10px;
+    line-height: 1.5;
+}
+
+.estado.ok {
+    display: block;
+    background: #e8f5e9;
+    color: #14532d;
+    border: 1px solid #a7d7b2;
+}
+
+.estado.bad {
+    display: block;
+    background: #fff0ef;
+    color: #8f1d16;
+    border: 1px solid #f0b5b0;
+}
+
+.nota {
+    font-size: .82rem;
+    color: #64746b;
+    line-height: 1.5;
+    margin-top: 22px;
+}
+
+.volver {
+    display: inline-block;
+    margin: 20px 0;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media(max-width:520px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .botones {
+        flex-direction: column;
+    }
+
+    .botones button {
+        width: 100%;
+    }
+}
