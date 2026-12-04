@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d27">
+  <title>Galería | Ehécatl</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="subhero subhero-gallery">
+    <nav class="nav wrap">
+      <a class="brand" href="index.html">EHÉCATL<span>.</span></a>
+      <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu"><i></i><i></i><i></i></button>
+      <ul id="navMenu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="parque.html">El parque</a></li>
+        <li><a href="actividades.html">Actividades</a></li>
+        <li><a class="current" href="galeria.html">Galería</a></li>
+        <li><a href="mapa.html">Mapa</a></li>
+        <li><a href="cuidado.html">Cuidemos Ehécatl</a></li>
+        <li><a href="juego.html">Eco-reto</a></li>
+      </ul>
+      <a class="nav-pill" href="mapa.html">Planear visita ↗</a>
+    </nav>
+    <div class="subhero-content wrap">
+      <span class="kicker light">EL PARQUE EN IMÁGENES</span>
+      <h1>Pequeños detalles,<br><em>grandes maravillas.</em></h1>
+      <p>Fotografías de espacios y especies relacionadas con el Parque Ecológico Ehécatl.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section wrap">
+      <div class="section-title reveal">
+        <span class="kicker">GALERÍA FOTOGRÁFICA</span>
+        <h2>Un vistazo a <em>Ehécatl.</em></h2>
+        <p>Selecciona una imagen para verla ampliada.</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filtrar fotografías">
+        <button class="filter active" data-filter="all">Todas</button>
+        <button class="filter" data-filter="aves">Aves</button>
+        <button class="filter" data-filter="polinizadores">Polinizadores</button>
+        <button class="filter" data-filter="fauna">Fauna</button>
+        <button class="filter" data-filter="espacios">Espacios</button>
+      </div>
+
+      <div class="photo-grid">
+        <button class="photo-tile tall" data-category="aves" data-full="https://pbs.twimg.com/media/GKl1JhNXgAAETBK.jpg">
+          <img src="https://pbs.twimg.com/media/GKl1JhNXgAAETBK.jpg" alt="Pavo real del aviario" loading="lazy">
+          <span>Pavo real · Aviario</span>
+        </button>
+
+        <button class="photo-tile" data-category="polinizadores" data-full="https://assets.reporteindigo.com/__export/1766868335889/sites/reporteindigo/img/2025/12/27/el_parque_ehexcatl_en_ecatepec_alberga_un_jardixn_para_insectos_polinizadores.jpg_1909828379.jpg">
+          <img src="https://assets.reporteindigo.com/__export/1766868335889/sites/reporteindigo/img/2025/12/27/el_parque_ehexcatl_en_ecatepec_alberga_un_jardixn_para_insectos_polinizadores.jpg_1909828379.jpg" alt="Mariposa monarca en jardín de polinizadores" loading="lazy">
+          <span>Mariposa · Jardín de polinizadores</span>
+        </button>
+
+        <button class="photo-tile" data-category="fauna" data-full="https://blob.posta.com.mx/images/2024/03/14/whatsapp_image_2024-03-14_at_2.19.24_pm-focus-0-0-1479-828.webp">
+          <img src="https://blob.posta.com.mx/images/2024/03/14/whatsapp_image_2024-03-14_at_2.19.24_pm-focus-0-0-1479-828.webp" alt="Jaguar en instalaciones del zoológico" loading="lazy">
+          <span>Jaguar · Zoológico</span>
+        </button>
+
+        <button class="photo-tile" data-category="espacios" data-full="https://villaacevedo.wordpress.com/wp-content/uploads/2013/07/hgc-69.jpg">
+          <img src="https://villaacevedo.wordpress.com/wp-content/uploads/2013/07/hgc-69.jpg" alt="Interior del aviario" loading="lazy">
+          <span>Instalaciones · Aviario</span>
+        </button>
+
+        <button class="photo-tile" data-category="fauna" data-full="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/69/c9/c1/photo0jpg.jpg?h=-1&s=1&w=1200">
+          <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/69/c9/c1/photo0jpg.jpg?h=-1&s=1&w=900" alt="Visitantes en un área del parque" loading="lazy">
+          <span>Visita familiar · Parque</span>
+        </button>
+
+        <button class="photo-tile" data-category="polinizadores" data-full="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=90">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=85" alt="Flores de colores como referencia de flora" loading="lazy">
+          <span>Flores · Flora</span>
+        </button>
+      </div>
+
+      <p class="footnote dark-note">Créditos y contexto: las fotos identificadas como del parque provienen de publicaciones periodísticas, institucionales o de visitantes. La imagen de flores es ilustrativa. La disponibilidad de cada espacio puede variar.</p>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Fotografía ampliada">
+    <button id="lightboxClose" aria-label="Cerrar">×</button>
+    <img id="lightboxImg" alt="">
+  </div>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html">EHÉCATL<span>.</span></a>
+      <p>Un espacio para aprender, convivir y cuidar.</p>
+      <div class="footer-nav">       <a href="index.html#contacto">Contacto y agradecimientos</a>
+        <a href="index.html">Inicio</a>
+        <a href="parque.html">El parque</a>
+        <a href="galeria.html">Galería</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="cuidado.html">Cuidemos Ehécatl</a>
+        <a href="juego.html">Eco-reto</a>
+      </div>
+      <small>Las fotografías tienen fines informativos y educativos.</small>
+    </div>
+  </footer>
+
+
+  <nav class="page-turner wrap" aria-label="Navegación entre páginas">
+    <a class="page-arrow" href="actividades.html" aria-label="Página anterior">← <span>Anterior</span></a>
+    <span class="page-indicator">4 / 7 · Galería</span>
+    <a class="page-arrow next" href="mapa.html" aria-label="Página siguiente"><span>Siguiente</span> →</a>
+  </nav>
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+</body>
+</html>

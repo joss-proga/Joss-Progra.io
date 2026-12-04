@@ -1,0 +1,48 @@
+/* Estilos adicionales del Eco-reto. Se complementan con style.css */
+.eco-game{padding-top:64px;padding-bottom:76px}
+.game-intro,.game-finish{display:grid;grid-template-columns:.85fr 1.15fr;gap:38px;align-items:center;background:#f3f5ed;border:1px solid #dce5d9;border-radius:26px;padding:clamp(24px,5vw,58px);box-shadow:0 18px 50px #102d2712}
+.game-intro h2,.game-finish h2{font-size:clamp(2rem,5vw,3.5rem);line-height:1.04;margin:12px 0}
+.game-intro h2 em,.game-finish h2 em{color:#63856c}
+.game-intro p,.game-finish p{line-height:1.75;color:#52645a;max-width:650px}
+.intro-art{min-height:290px;border-radius:22px;background:radial-gradient(circle at 50% 40%,#d5e9b7,#8eaf83 55%,#315b45);display:flex;align-items:center;justify-content:center;gap:10px;overflow:hidden;position:relative}
+.intro-art:before,.intro-art:after{content:"";position:absolute;border:1px solid #ffffff55;border-radius:50%;width:260px;height:260px}
+.intro-art:after{width:340px;height:340px}
+.intro-art span{font-size:clamp(2.6rem,7vw,5rem);filter:drop-shadow(0 8px 8px #173a2c55);z-index:1;animation:floatLeaf 3s ease-in-out infinite}
+.intro-art span:nth-child(2){animation-delay:.4s}.intro-art span:nth-child(3){animation-delay:.8s}
+@keyframes floatLeaf{50%{transform:translateY(-13px) rotate(5deg)}}
+.mission-list{list-style:none;padding:0;margin:22px 0;line-height:2;color:#315b45}
+.hidden{display:none!important}
+.game-board{max-width:900px;margin:auto}
+.game-hud{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px}
+.game-hud>div{background:#102d27;color:#fff;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:5px}
+.game-hud small{font-size:.68rem;letter-spacing:.12em;color:#b9d0bd}.game-hud strong{font-size:1.1rem}
+.zone-progress{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:18px 0 24px}
+.zone-progress span{text-align:center;padding:11px 5px;border-radius:30px;background:#e8eee6;color:#607267;font-size:.82rem;font-weight:700}
+.zone-progress span.active{background:#315b45;color:white}.zone-progress span.done{background:#d4e7c9;color:#315b45}
+.challenge-card{background:#fff;border:1px solid #e0e8de;border-radius:24px;padding:clamp(22px,4vw,42px);box-shadow:0 18px 50px #102d2710}
+.challenge-heading{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.challenge-number{font-size:.75rem;color:#718176;font-weight:800;letter-spacing:.08em}
+.challenge-visual{margin:22px 0 10px;background:linear-gradient(135deg,#e8f1df,#f5f2df);border-radius:17px;min-height:105px;display:grid;place-items:center;font-size:3rem;letter-spacing:.12em}
+.challenge-card h2{font-size:clamp(1.6rem,4vw,2.4rem);margin:12px 0}
+.challenge-card>p{line-height:1.7;color:#5d6c62}
+.challenge-area{display:grid;gap:11px;margin:24px 0}
+.answer-option,.sort-option{border:1px solid #d7e2d6;background:#f8faf6;color:#244536;border-radius:13px;padding:15px 17px;text-align:left;font:inherit;font-weight:650;cursor:pointer;transition:.2s}
+.answer-option:hover,.sort-option:hover{transform:translateY(-2px);border-color:#6c9873;background:#edf5e9}
+.answer-option:disabled,.sort-option:disabled{cursor:default;opacity:.8;transform:none}
+.answer-option.correct{background:#e1f2df;border-color:#5c9b61}.answer-option.wrong{background:#f9e8df;border-color:#c77b5d}
+.game-feedback{min-height:28px;line-height:1.55;font-weight:650;color:#315b45}
+.challenge-actions{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:14px}
+.hint-btn{border:0;background:transparent;color:#52775b;font:inherit;font-weight:700;cursor:pointer;padding:12px 0}
+.sort-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.sort-option{display:flex;align-items:center;gap:12px;min-height:68px}
+.sort-option .symbol{font-size:1.6rem}
+.finish-icon{font-size:4rem;grid-column:1/-1}
+.game-finish{grid-template-columns:1fr;text-align:center;max-width:850px;margin:auto;gap:12px}
+.game-finish p{margin:0 auto}
+.finish-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.finish-stats div{background:#fff;border:1px solid #e0e8de;border-radius:16px;padding:18px}
+.finish-stats strong{display:block;font-size:2rem;color:#315b45}.finish-stats small{font-size:.7rem;letter-spacing:.1em;color:#718176}
+.badge-shelf{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:8px 0 20px}
+.badge-item{background:#fff;border:1px solid #dce5d9;border-radius:14px;padding:13px 16px;min-width:125px}
+.badge-item b{display:block;font-size:1.8rem}.badge-item small{color:#52645a;font-weight:700}
+@media(max-width:700px){.eco-game{padding-top:35px}.game-intro{grid-template-columns:1fr}.intro-art{min-height:190px;grid-row:1}.game-hud{grid-template-columns:repeat(2,1fr)}.zone-progress span{font-size:.68rem}.challenge-heading{align-items:flex-start;flex-direction:column}.sort-grid{grid-template-columns:1fr}.challenge-actions{align-items:flex-start;flex-direction:column}.finish-stats{gap:7px}.finish-stats div{padding:12px}.finish-stats strong{font-size:1.5rem}}

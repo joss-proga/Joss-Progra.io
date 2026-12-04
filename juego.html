@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d27">
+  <title>Eco-reto: Guardianes de Ehécatl</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="juego-extra.css">
+  <script src="script.js" defer></script>
+  <script src="juego.js" defer></script>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="subhero subhero-game">
+    <nav class="nav wrap">
+      <a class="brand" href="index.html">EHÉCATL<span>.</span></a>
+      <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu"><i></i><i></i><i></i></button>
+      <ul id="navMenu">
+        <li><a href="index.html">Inicio</a></li><li><a href="parque.html">El parque</a></li>
+        <li><a href="actividades.html">Actividades</a></li><li><a href="galeria.html">Galería</a></li>
+        <li><a href="mapa.html">Mapa</a></li><li><a href="cuidado.html">Cuidemos Ehécatl</a></li>
+        <li><a class="current" href="juego.html">Eco-reto</a></li>
+      </ul>
+      <a class="nav-pill" href="parque.html">Aprender más ↗</a>
+    </nav>
+    <div class="subhero-content wrap">
+      <span class="kicker light">AVENTURA INTERACTIVA</span>
+      <h1>La misión de los<br><em>guardianes de Ehécatl.</em></h1>
+      <p>Explora, toma decisiones y supera desafíos para recuperar el equilibrio del parque.</p>
+    </div>
+  </header>
+
+  <main class="eco-game wrap">
+    <section class="game-intro" id="gameStart">
+      <div class="intro-art" aria-hidden="true"><span>🌳</span><span>🦋</span><span>🐦</span></div>
+      <div>
+        <span class="kicker">TU AVENTURA COMIENZA AQUÍ</span>
+        <h2>El parque necesita<br><em>un guardián.</em></h2>
+        <p>Completa cuatro zonas: Bosque vivo, Hogar de las aves, Zona limpia y Reto final. Gana semillas, consigue insignias y ayuda a que Ehécatl sea un lugar más saludable.</p>
+        <ul class="mission-list">
+          <li>✦ 4 zonas con desafíos diferentes</li>
+          <li>✦ Preguntas, decisiones y retos de clasificación</li>
+          <li>✦ Pistas, puntos e insignias desbloqueables</li>
+        </ul>
+        <button class="btn btn-dark" id="startGame">Comenzar aventura →</button>
+      </div>
+    </section>
+
+    <section class="game-board hidden" id="gameBoard" aria-live="polite">
+      <div class="game-hud">
+        <div><small>GUARDIÁN</small><strong id="guardianName">Explorador</strong></div>
+        <div><small>SEMILLAS</small><strong>🌱 <span id="score">0</span></strong></div>
+        <div><small>VIDAS</small><strong id="lives">❤️❤️❤️</strong></div>
+        <div><small>INSIGNIAS</small><strong id="badgeCount">0 / 4</strong></div>
+      </div>
+      <div class="zone-progress" id="zoneProgress">
+        <span class="active">1. Bosque</span><span>2. Aves</span><span>3. Residuos</span><span>4. Final</span>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-heading">
+          <span class="kicker" id="zoneKicker">ZONA 1 · BOSQUE VIVO</span>
+          <span class="challenge-number" id="challengeNumber">RETO 1 DE 4</span>
+        </div>
+        <div class="challenge-visual" id="challengeVisual">🌲 🌿 🦋</div>
+        <h2 id="challengeTitle">Una nueva misión</h2>
+        <p id="challengeText"></p>
+        <div id="challengeArea" class="challenge-area"></div>
+        <div class="game-feedback" id="gameFeedback" role="status"></div>
+        <div class="challenge-actions">
+          <button class="hint-btn" id="hintButton">💡 Usar una pista</button>
+          <button class="btn btn-dark hidden" id="continueButton">Continuar →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-finish hidden" id="gameFinish">
+      <div class="finish-icon" id="finishIcon">🏅</div>
+      <span class="kicker">MISIÓN COMPLETADA</span>
+      <h2 id="finishTitle">¡Lo lograste!</h2>
+      <p id="finishText"></p>
+      <div class="finish-stats">
+        <div><strong id="finalScore">0</strong><small>SEMILLAS</small></div>
+        <div><strong id="finalBadges">0/4</strong><small>INSIGNIAS</small></div>
+        <div><strong id="finalAccuracy">0%</strong><small>ACIERTOS</small></div>
+      </div>
+      <div class="badge-shelf" id="badgeShelf"></div>
+      <button class="btn btn-dark" id="restartGame">Jugar de nuevo ↻</button>
+      <a class="under-link" href="cuidado.html">Descubre cómo cuidar el parque ↗</a>
+    </section>
+  </main>
+
+  <section class="section pale">
+    <div class="wrap mini-facts">
+      <div><span class="kicker">RECUERDA</span><h2>Ser guardián<br><em>también es actuar.</em></h2></div>
+      <p>Respeta a los animales: obsérvalos a distancia, no los alimentes con comida humana y evita hacer ruido cerca de sus refugios.</p>
+      <p>Reduce los residuos, separa correctamente la basura y cuida las plantas. Las pequeñas acciones ayudan a conservar los espacios naturales.</p>
+    </div>
+  </section>
+  <footer class="footer"><div class="wrap footer-inner">
+    <a class="brand" href="index.html">EHÉCATL<span>.</span></a>
+    <p>Un espacio para aprender, convivir y cuidar.</p>
+    <div class="footer-nav"><a href="index.html#contacto">Contacto y agradecimientos</a><a href="index.html">Inicio</a><a href="parque.html">El parque</a><a href="cuidado.html">Cuidemos Ehécatl</a></div>
+    <small>Juego educativo · El progreso se mantiene únicamente durante esta partida.</small>
+  </div></footer>
+  <nav class="page-turner wrap" aria-label="Navegación entre páginas">
+    <a class="page-arrow" href="cuidado.html">← <span>Anterior</span></a>
+    <span class="page-indicator">7 / 7 · Eco-reto</span>
+    <a class="page-arrow next" href="index.html"><span>Inicio</span> →</a>
+  </nav>
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+</body>
+</html>

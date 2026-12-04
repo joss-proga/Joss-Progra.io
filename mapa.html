@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d27">
+  <title>Mapa y visita | Ehécatl</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="subhero subhero-map">
+    <nav class="nav wrap">
+      <a class="brand" href="index.html">EHÉCATL<span>.</span></a>
+      <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu"><i></i><i></i><i></i></button>
+      <ul id="navMenu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="parque.html">El parque</a></li>
+        <li><a href="actividades.html">Actividades</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a class="current" href="mapa.html">Mapa</a></li>
+        <li><a href="cuidado.html">Cuidemos Ehécatl</a></li>
+        <li><a href="juego.html">Eco-reto</a></li>
+      </ul>
+      <a class="nav-pill" href="actividades.html">Ver actividades ↗</a>
+    </nav>
+    <div class="subhero-content wrap">
+      <span class="kicker light">PLANEA TU VISITA</span>
+      <h1>Encuentra el<br><em>camino a Ehécatl.</em></h1>
+      <p>Consulta la ubicación, revisa los datos prácticos y organiza tu recorrido.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section wrap">
+      <div class="section-title reveal">
+        <span class="kicker">UBICACIÓN</span>
+        <h2>Parque Ecológico<br><em>Ehécatl.</em></h2>
+        <p>Prolongación de Avenida Agricultura, colonia La Mora / Tata Félix, Ecatepec de Morelos, Estado de México.</p>
+      </div>
+
+      <div class="map-layout">
+        <div class="map-embed reveal">
+          <iframe title="Mapa del Parque Ecológico Ehécatl en Ecatepec" src="https://www.google.com/maps?q=Parque%20Ecol%C3%B3gico%20Eh%C3%A9catl%2C%20Ecatepec%20de%20Morelos&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+
+        <aside class="visit-card reveal">
+          <span class="kicker">DATOS PARA TU VISITA</span>
+          <h3>Antes de salir</h3>
+          <ul>
+            <li><b>Ubicación</b><span>Prol. Av. Agricultura, Ecatepec</span></li>
+            <li><b>Municipio</b><span>Ecatepec de Morelos, Edo. Méx.</span></li>
+            <li><b>Horario publicado</b><span>Martes a viernes: 10:00–16:00<br>Sábado y domingo: 10:00–17:00</span></li>
+            <li><b>Acceso</b><span>Verifica costos y condiciones de cada recinto.</span></li>
+          </ul>
+          <a class="btn btn-dark" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Parque+Ecologico+Ehecatl+Ecatepec">Abrir indicaciones ↗</a>
+          <small>El horario anterior fue publicado por el Ayuntamiento en febrero de 2025; confirma que siga vigente antes de acudir.</small>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section pale">
+      <div class="wrap">
+        <div class="section-title">
+          <span class="kicker">RECOMENDACIONES</span>
+          <h2>Visita con respeto<br>y <em>disfruta más.</em></h2>
+        </div>
+        <div class="tips-grid">
+          <article>
+            <b>01</b>
+            <h3>Consulta avisos</h3>
+            <p>Algunas instalaciones pueden tener horarios distintos o cierres temporales.</p>
+          </article>
+          <article>
+            <b>02</b>
+            <h3>Lleva lo necesario</h3>
+            <p>Usa ropa cómoda, agua para hidratarte y protección solar adecuada.</p>
+          </article>
+          <article>
+            <b>03</b>
+            <h3>Cuida el entorno</h3>
+            <p>No alimentes a los animales ni retires plantas, flores o elementos naturales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html">EHÉCATL<span>.</span></a>
+      <p>Un espacio para aprender, convivir y cuidar.</p>
+      <div class="footer-nav">        <a href="index.html#contacto">Contacto y agradecimientos</a>
+        <a href="index.html">Inicio</a>
+        <a href="parque.html">El parque</a>
+        <a href="actividades.html">Actividades</a>
+        <a href="galeria.html">Galería</a>
+        <a href="cuidado.html">Cuidemos Ehécatl</a>
+        <a href="juego.html">Eco-reto</a>
+      </div>
+      <small>Verifica horarios y servicios en los canales oficiales del municipio.</small>
+    </div>
+  </footer>
+
+
+  <nav class="page-turner wrap" aria-label="Navegación entre páginas">
+    <a class="page-arrow" href="galeria.html" aria-label="Página anterior">← <span>Anterior</span></a>
+    <span class="page-indicator">5 / 7 · Mapa</span>
+    <a class="page-arrow next" href="cuidado.html" aria-label="Página siguiente"><span>Siguiente</span> →</a>
+  </nav>
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+</body>
+</html>
