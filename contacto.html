@@ -1,0 +1,298 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | Parque Ehécatl</title>
+
+    <!-- HOJA DE ESTILOS GENERAL -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- VALIDACIONES DEL FORMULARIO -->
+    <script src="contacto.js" defer></script>
+</head>
+
+<body>
+
+    <!-- BARRA DE PROGRESO -->
+    <div class="progress" id="progress"></div>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header style="background: var(--forest);">
+        <nav class="nav wrap">
+
+            <a class="brand" href="index.html">
+                EHÉCATL<span>.</span>
+            </a>
+
+            <!-- BOTÓN PARA MENÚ MÓVIL -->
+            <button class="menu-btn" id="menuBtn"
+                    type="button"
+                    aria-label="Abrir menú"
+                    aria-expanded="false">
+                <i></i>
+                <i></i>
+                <i></i>
+            </button>
+
+            <ul id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="parque.html">El parque</a></li>
+                <li><a href="actividades.html">Actividades</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="mapa.html">Mapa</a></li>
+                <li><a href="cuidado.html">Cuidemos Ehécatl</a></li>
+                <li><a href="juego.html">Eco-reto</a></li>
+                <li><a class="current" href="contacto.html">Contacto</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contacto-page">
+
+        <div class="contacto-contenedor">
+
+            <!-- ENCABEZADO -->
+            <header class="contacto-encabezado">
+
+                <span class="contacto-etiqueta">
+                    PARQUE ECOLÓGICO EHÉCATL
+                </span>
+
+                <h1>Contáctanos</h1>
+
+                <p>
+                    Comparte tus dudas, sugerencias y propuestas
+                    para contribuir al cuidado de nuestro parque.
+                    Tu participación ayuda a construir un futuro
+                    con menos residuos y un ambiente más limpio.
+                </p>
+
+            </header>
+
+
+            <!-- FORMULARIO -->
+            <section class="contacto-card">
+
+                <h2>Formulario de contacto</h2>
+
+                <p class="contacto-descripcion">
+                    Completa únicamente los datos necesarios.
+                    No escribas contraseñas, datos bancarios,
+                    domicilios particulares ni información privada
+                    de otras personas.
+                </p>
+
+
+                <form id="formContacto" class="formulario-contacto" novalidate>
+
+                    <!-- NOMBRE -->
+                    <div class="campo-contacto">
+
+                        <label for="nombre">Nombre *</label>
+
+                        <input
+                            type="text"
+                            id="nombre"
+                            maxlength="50"
+                            placeholder="Escribe tu nombre"
+                            autocomplete="name"
+                            required
+                        >
+
+                        <small class="contacto-ayuda">
+                            Solo letras y espacios. Máximo 50 caracteres.
+                        </small>
+
+                        <span class="contacto-error" id="error-nombre"></span>
+
+                    </div>
+
+
+                    <!-- CORREO -->
+                    <div class="campo-contacto">
+
+                        <label for="correo">Correo electrónico *</label>
+
+                        <input
+                            type="email"
+                            id="correo"
+                            maxlength="100"
+                            placeholder="ejemplo@correo.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <small class="contacto-ayuda">
+                            Introduce un correo electrónico válido.
+                        </small>
+
+                        <span class="contacto-error" id="error-correo"></span>
+
+                    </div>
+
+
+                    <!-- MOTIVO -->
+                    <div class="campo-contacto">
+
+                        <label for="tema">Motivo del mensaje *</label>
+
+                        <select id="tema" required>
+
+                            <option value="">Selecciona una opción</option>
+
+                            <option value="Sugerencia ambiental">
+                                Sugerencia ambiental
+                            </option>
+
+                            <option value="Reporte de residuos">
+                                Reporte de residuos
+                            </option>
+
+                            <option value="Información del proyecto">
+                                Información del proyecto
+                            </option>
+
+                            <option value="Actividad comunitaria">
+                                Actividad comunitaria
+                            </option>
+
+                            <option value="Problema con la página">
+                                Problema con la página
+                            </option>
+
+                            <option value="Otro asunto relacionado con el parque">
+                                Otro asunto relacionado con el parque
+                            </option>
+
+                        </select>
+
+                        <span class="contacto-error" id="error-tema"></span>
+
+                    </div>
+
+
+                    <!-- MENSAJE -->
+                    <div class="campo-contacto">
+
+                        <label for="mensaje">Mensaje *</label>
+
+                        <textarea
+                            id="mensaje"
+                            rows="6"
+                            minlength="20"
+                            maxlength="600"
+                            placeholder="Escribe tu duda o propuesta..."
+                            required
+                        ></textarea>
+
+                        <div class="contador-caracteres">
+                            <span id="contador">0</span>/600 caracteres
+                        </div>
+
+                        <small class="contacto-ayuda">
+                            El mensaje debe estar relacionado con el Parque
+                            Ehécatl, el medio ambiente o el proyecto.
+                        </small>
+
+                        <span class="contacto-error" id="error-mensaje"></span>
+
+                    </div>
+
+
+                    <!-- CONFIRMACIÓN -->
+                    <div class="contacto-confirmacion">
+
+                        <input type="checkbox" id="acepto">
+
+                        <label for="acepto">
+                            Confirmo que mi mensaje es respetuoso y no
+                            contiene información privada de otras personas. *
+                        </label>
+
+                    </div>
+
+                    <span class="contacto-error" id="error-acepto"></span>
+
+
+                    <!-- BOTONES -->
+                    <div class="contacto-acciones">
+
+                        <button type="submit" class="contacto-boton">
+                            Validar formulario
+                        </button>
+
+                        <button type="reset"
+                                class="contacto-boton contacto-boton-secundario">
+                            Limpiar
+                        </button>
+
+                    </div>
+
+
+                    <!-- ESTADO -->
+                    <div id="estado"
+                         class="contacto-estado"
+                         role="status"
+                         aria-live="polite">
+                    </div>
+
+
+                    <!-- AVISO -->
+                    <p class="contacto-nota-final">
+                        Este formulario valida los datos en el navegador.
+                        Para enviar y recibir mensajes realmente se necesita
+                        conectarlo a un servidor seguro.
+                    </p>
+
+                </form>
+
+            </section>
+
+
+            <!-- REGRESAR -->
+            <a href="index.html" class="contacto-regreso">
+                ← Volver al inicio
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- FUNCIONAMIENTO DEL MENÚ -->
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const navMenu = document.getElementById("navMenu");
+
+        menuBtn.addEventListener("click", function () {
+
+            navMenu.classList.toggle("open");
+
+            const abierto = navMenu.classList.contains("open");
+
+            menuBtn.setAttribute("aria-expanded", abierto);
+
+        });
+
+        // Cerrar el menú al seleccionar una página
+        navMenu.querySelectorAll("a").forEach(function (enlace) {
+
+            enlace.addEventListener("click", function () {
+
+                navMenu.classList.remove("open");
+                menuBtn.setAttribute("aria-expanded", "false");
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>
